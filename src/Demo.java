@@ -30,19 +30,15 @@ public class Demo {
         stack.push(13);
         stack.push(19);
         stack.push(23);
-        stack.pop();
-        stack.pop();
-        stack.pop();
-        stack.pop();
-        stack.pop();
-        stack.pop();
-        stack.pop();
+        stack.push(7);
+        stack.push(9);
         stack.pop();
 
 
         System.out.println();
         System.out.println(stack.pop());
         stack.show();
+        System.out.println();
         System.out.println("size is " + stack.size());
         System.out.println("Is empty : " + stack.isEmpty());
     }
